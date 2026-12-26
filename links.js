@@ -27,8 +27,8 @@ const PAGE = {
 
   // 쿠팡 추천템. 한 줄을 복사해서 붙여넣으면 추가돼요.
   // 번호는 위에서부터 1, 2, 3 자동으로 붙어요. 새 제품을 맨 아래에 넣으면 기존 번호가 안 바뀌어요.
-  // image 는 images 폴더에 사진을 넣고 "images/파일이름.jpg" (없으면 "")
+  // image 는 images 폴더에 사진을 넣고 "images/파일이름.jpg", 또는 https:// 로 시작하는 사진 주소 (없으면 "")
   products: [
-    { name: "곰곰 칠레 레몬", note: "토마토 빠에야 만들기 재료", category: "요리", image: "", url: "https://link.coupang.com/a/jNy7Dtii9k" },
+    { name: "곰곰 칠레 레몬", note: "토마토 빠에야 만들기 재료", category: "요리", image: "https://thumbnail15.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/48643047466650-3f006914-ac48-467b-b647-8a58f63998a0.jpg", url: "https://link.coupang.com/a/jNzyjNmD2i" },
   ],
 };
