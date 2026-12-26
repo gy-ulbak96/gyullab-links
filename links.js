@@ -23,14 +23,12 @@ const PAGE = {
   ],
 
   // 분류 버튼 순서
-  categories: ["식단", "일상", "운동"],
+  categories: ["식단", "요리", "일상", "운동"],
 
   // 쿠팡 추천템. 한 줄을 복사해서 붙여넣으면 추가돼요.
   // 번호는 위에서부터 1, 2, 3 자동으로 붙어요. 새 제품을 맨 아래에 넣으면 기존 번호가 안 바뀌어요.
   // image 는 images 폴더에 사진을 넣고 "images/파일이름.jpg" (없으면 "")
   products: [
-    { name: "제품 이름 1", note: "추천하는 이유 한 줄", category: "식단", image: "", url: "" },
-    { name: "제품 이름 2", note: "추천하는 이유 한 줄", category: "일상", image: "", url: "" },
-    { name: "제품 이름 3", note: "추천하는 이유 한 줄", category: "운동", image: "", url: "" },
+    { name: "곰곰 칠레 레몬", note: "토마토 빠에야 만들기 재료", category: "요리", image: "", url: "https://link.coupang.com/a/jNy7Dtii9k" },
   ],
 };
