@@ -31,5 +31,6 @@ const PAGE = {
   products: [
     { name: "곰곰 칠레 레몬", note: "토마토 빠에야 만들기 재료", category: "요리", image: "https://thumbnail15.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/48643047466650-3f006914-ac48-467b-b647-8a58f63998a0.jpg", url: "https://link.coupang.com/a/jNzyjNmD2i" },
     { name: "홍다리 얼룩새우 20마리 (냉동)", note: "토마토 빠에야 만들기 재료", category: "요리", image: "https://thumbnail7.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2020/11/09/15/2/76344ec9-442c-44c3-8ff1-3119ba8c5ee7.jpg", url: "https://link.coupang.com/a/jNz3f1kVWe" },
+    { name: "홍합살 200g (냉장)", note: "토마토 빠에야 만들기 재료", category: "요리", image: "https://t5a.coupangcdn.com/thumbnails/remote/212x212ex/image/rs_quotation_api/habdqtrd/bc45b5a29ab64c8a9195e8c3c2683274.jpg", url: "https://link.coupang.com/a/jNAkXHAU4y" },
   ],
 };
