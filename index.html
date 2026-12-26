@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gyuulab 링크 모음</title>
+<meta name="description" content="gyuulab의 링크와 추천템을 모아둔 곳">
+<meta name="theme-color" content="#efefed">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="gyuulab 링크 모음">
+<meta property="og:description" content="gyuulab의 링크와 추천템을 모아둔 곳">
+<meta property="og:url" content="https://gyullab.com/">
+<meta property="og:image" content="https://gyullab.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%23232323'/><circle cx='16' cy='16' r='6' fill='%23ffd84d'/></svg>">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{--card:#fff;--yellow:#ffd84d;--r:8px;
+  --bg:#efefed;--check:rgba(90,90,90,.085);--ink:#232323;--sub:#5a5a5a;--main:#232323;--mainsub:#dcdcdc;--act:#232323}
+:root[data-theme=yellow]{--bg:#fff3cb;--check:rgba(250,184,40,.2);--ink:#38280f;--sub:#6b5430;--main:#bf4413;--mainsub:#ffe9dc;--act:#b03c0e}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+body{background:repeating-linear-gradient(0deg,var(--check) 0 20px,transparent 20px 40px),repeating-linear-gradient(90deg,var(--check) 0 20px,transparent 20px 40px),var(--bg);min-height:100vh;color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;line-height:1.5;word-break:keep-all;overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
+main{max-width:520px;margin:0 auto;padding:16px 16px 56px}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--main);outline-offset:3px}
+[data-theme=tartan] body{--sub:#4d4d4d;background:repeating-linear-gradient(45deg,rgba(60,60,60,.045) 0 1px,transparent 1px 3px),repeating-linear-gradient(0deg,rgba(90,90,90,.1) 0px 20px,transparent 20px 44px,rgba(255,255,255,0.3) 44px 48px,rgba(255,255,255,0.8) 48px 52px,rgba(255,255,255,0.18) 52px 58px,rgba(255,255,255,0.95) 58px 63px,rgba(255,255,255,0.18) 63px 69px,rgba(255,255,255,0.8) 69px 73px,rgba(255,255,255,0.3) 73px 77px,transparent 77px 88px),repeating-linear-gradient(90deg,rgba(90,90,90,.1) 0px 20px,transparent 20px 44px,rgba(255,255,255,0.3) 44px 48px,rgba(255,255,255,0.8) 48px 52px,rgba(255,255,255,0.18) 52px 58px,rgba(255,255,255,0.95) 58px 63px,rgba(255,255,255,0.18) 63px 69px,rgba(255,255,255,0.8) 69px 73px,rgba(255,255,255,0.3) 73px 77px,transparent 77px 88px),#d3d3d1}
+[data-theme=tartan] header p{color:var(--ink);font-weight:500}
+[data-theme^=crayon] body{background:#fff url(images/check-dark.png) 50% 0/480px}
+[data-theme=crayon-light] body{background-image:url(images/check-light.png)}
+[data-theme^=crayon] :is(.ad,.link:not(.big),.item,.chips button){box-shadow:0 0 0 1.5px #232323}
+[data-theme^=crayon] :is(h1,header p,h2,.num){background:#fff;width:fit-content;border-radius:var(--r)}
+[data-theme^=crayon] h1{padding:4px 12px 8px;margin-left:-4px}
+[data-theme^=crayon] header p{padding:3px 12px;margin:-4px 0 0 -4px;color:var(--ink)}
+[data-theme^=crayon] h2{padding:2px 12px;margin-left:-4px}
+[data-theme^=crayon] .num{padding:0 5px;margin-left:-3px}
+h1,h2,.num,.link.big b{font-family:Jua,"Pretendard Variable",sans-serif!important;font-weight:400!important;letter-spacing:-.01em!important}
+.ad{font-size:14px;color:var(--ink);background:var(--card);border-radius:var(--r);padding:10px 14px}
+header{padding:36px 4px 28px}
+h1{font-size:46px;font-weight:800;letter-spacing:-.045em;line-height:1.05}
+header p{margin-top:10px;font-size:17px;color:var(--sub)}
+.links{display:grid;gap:10px}
+.link{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;padding:14px 20px;border-radius:var(--r);background:var(--card);transition:transform .15s}
+.link b{display:block;font-size:17px;font-weight:700}
+.link span span{font-size:14px;color:var(--sub)}
+.link svg{flex:none;width:20px;height:20px}
+.link.big{background:var(--main);color:#fff;padding:20px 22px;align-items:center}
+.link.big b{font-size:22px;font-weight:800;letter-spacing:-.03em;line-height:1.25;margin-bottom:4px}
+.link.big span span{color:var(--mainsub);font-size:14px}
+.link.big svg{box-sizing:content-box;padding:11px;border-radius:var(--r);background:var(--yellow);color:var(--ink)}
+.shop{margin-top:44px}
+.head{display:flex;align-items:center;gap:8px;padding:0 4px}
+h2{font-size:25px;font-weight:800;letter-spacing:-.03em}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips button{font:inherit;font-size:15px;font-weight:600;min-height:44px;padding:0 17px;border:0;border-radius:var(--r);background:var(--card);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:#fff}
+.grid{display:grid;gap:10px;margin:14px 0 0;padding:0;list-style:none}
+.grid li{display:grid;grid-template-columns:34px 1fr;align-items:center}
+.num{font-size:26px;font-weight:800;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.item{display:flex;background:var(--card);border-radius:var(--r);overflow:hidden;min-height:112px;transition:transform .15s}
+.pic{flex:none;width:112px;position:relative;background:#f4f4f2;display:grid;place-items:center;color:#8b8b86}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pic svg{width:36px;height:36px}
+.body{padding:13px 14px;display:flex;flex-direction:column;flex:1;min-width:0}
+.body b{font-size:16px;font-weight:700;line-height:1.35}
+.body span{font-size:14px;color:var(--sub);margin-top:2px}
+.body em{font-style:normal;font-size:14px;font-weight:700;color:var(--act);margin-top:auto;padding-top:8px}
+.draft .body em{color:var(--sub);font-weight:500}
+a.link:active,a.item:active{transform:scale(.98)}
+@media(hover:hover){a.link:hover,a.item:hover{transform:translateY(-2px)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <p class="ad" id="ad" hidden>이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+  <header><h1 id="name">gyuulab</h1><p id="intro"></p></header>
+  <nav class="links" id="links" aria-label="링크"></nav>
+  <section class="shop" id="shop" hidden>
+    <div class="head"><h2>추천템</h2></div>
+    <div class="chips" id="chips" hidden></div>
+    <ol class="grid" id="grid"></ol>
+  </section>
+  <noscript><p><a href="https://2026retro.gyullab.com">2026 연말회고록</a></p></noscript>
+</main>
+<script src="links.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const local=location.protocol==="file:"||["localhost","127.0.0.1"].includes(location.hostname);
+const ok=u=>/^https?:\/\//.test(u||"");
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e};
+const ARROW='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+const BAG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l1 12H4L5 8zM9 8V7a3 3 0 0 1 6 0v1"/></svg>';
+const box=(url,cls,rel)=>{const e=el(ok(url)?"a":"div",cls+(ok(url)?"":" draft"));if(ok(url)){e.href=url;e.target="_blank";e.rel=rel}return e};
+const visible=a=>(a||[]).filter(x=>ok(x.url)||local);
+
+const theme=new URLSearchParams(location.search).get("theme")||PAGE.theme;
+document.documentElement.dataset.theme=theme;
+if(theme==="yellow")document.querySelector("meta[name=theme-color]").content="#fff3cb";
+$("name").textContent=PAGE.name;$("intro").textContent=PAGE.intro;
+visible(PAGE.links).forEach(l=>{
+  const a=box(l.url,"link"+(l.big?" big":""),"noopener"),s=el("span");
+  s.append(el("b","",l.title));if(l.desc)s.append(el("span","",l.desc));
+  a.append(s);a.insertAdjacentHTML("beforeend",ARROW);$("links").append(a);
+});
+
+const items=visible(PAGE.products);
+if(items.length){
+  $("shop").hidden=$("ad").hidden=false;
+  const show=cat=>{
+    $("grid").replaceChildren(...items.map((p,i)=>[p,i+1]).filter(([p])=>!cat||p.category===cat).map(([p,n])=>{
+      const li=el("li"),a=box(p.url,"item","sponsored noopener"),pic=el("div","pic"),b=el("div","body");
+      pic.innerHTML=BAG;
+      if(p.image){const i=el("img");i.src=p.image;i.alt="";i.loading="lazy";i.onerror=()=>i.remove();pic.append(i)}
+      b.append(el("b","",p.name));if(p.note)b.append(el("span","",p.note));
+      b.append(el("em","",ok(p.url)?"쿠팡에서 보기":"링크 넣기 전"));
+      a.append(pic,b);li.append(el("span","num",String(n)),a);return li}));
+    [...$("chips").children].forEach(c=>c.setAttribute("aria-pressed",c.dataset.c===cat));
+  };
+  const used=new Set(items.map(p=>p.category).filter(Boolean)),order=PAGE.categories||[];
+  const cats=[...order.filter(c=>used.has(c)),...[...used].filter(c=>!order.includes(c))];
+  if(cats.length>1){
+    $("chips").hidden=false;
+    ["",...cats].forEach(c=>{const b=el("button","",c||"전체");b.type="button";b.dataset.c=c;b.onclick=()=>show(c);$("chips").append(b)});
+  }
+  show("");
+}
+</script>
+</body>
+</html>
